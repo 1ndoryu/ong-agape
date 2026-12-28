@@ -66,3 +66,6 @@ glory-rust-template.code-workspace
 
 !/scripts/quality/
 !/scripts/quality/*
+
+# Agente (privado, fuera de GitHub)
+Agente/
